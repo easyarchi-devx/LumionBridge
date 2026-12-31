@@ -70,4 +70,4 @@ Questions, bug reports, or feature suggestions? Reach out at **folarinizhaq@gmai
 
 ## License
 
-**All Rights Reserved** — Copyright © 2026 Folarin Izhaq. Free to install and use in 3ds Max for personal and commercial visualization projects; redistribution, modification, or resale of the plugin is prohibited without written permission. See [LICENSE](LICENSE) for full terms.
+**All Rights Reserved** — Copyright © 2026 EasyArchi (EasyArchi Viz and Architecture). Free to install and use in 3ds Max for personal and commercial visualization projects; redistribution, modification, or resale of the plugin is prohibited without written permission. See [LICENSE](LICENSE) for full terms.
